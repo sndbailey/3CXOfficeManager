@@ -1,8 +1,8 @@
 {
   "version": "1.2",
-  "build": "0.21",
-  "installer": "https://github.com/sndbailey/3CXOfficeManager/releases/download/v1.2.0.21/PBXOfficeManager-Setup-v1.2.0.21-win-x64.exe",
-  "sha256": "8780D7328B61A8FBBCEF6708A958432FADF151D1DCE4F49A6A2F6B31D2C8DAFB",
-  "notes": "PBX Office Manager v1.2.0.21: New voicemail greeting management, improved IVR department filtering, recording and activation controls, safe recording deletion, and unified Steel Blue and Soft Gold interface.",
-  "tag": "v1.2.0.21"
+  "build": "0.24",
+  "installer": "https://github.com/sndbailey/3CXOfficeManager/releases/download/v1.2.0.24/PBXOfficeManager-Setup-v1.2.0.24-win-x64.exe",
+  "sha256": "AD72B742BA5CAE95DD6D871E19C7979765C1FC346F402652A03B165BAC605A7B",
+  "notes": "Standalone v1.2.0.24 preview: native 3CX Caller ID blacklist, no duration selector or automatic expiration; legacy dates displayed as unenforced labels. Responsive layout retained. Windows test required.",
+  "tag": "v1.2.0.24"
 }
