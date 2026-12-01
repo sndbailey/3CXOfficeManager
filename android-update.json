@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "releaseTag": "android-v1.0.0",
+  "downloadUrl": "https://github.com/sndbailey/3CXOfficeManager/releases/download/android-v1.0.0/com.sbdevinc.pbxofficemanager-Signed.apk",
+  "sha256": "REPLACE_WITH_ACTUAL_SHA256",
+  "releaseNotes": "Initial Android development preview of PBX Office Manager."
+}
